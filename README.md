@@ -1,6 +1,18 @@
-# Food Delivery Management System
+# 🍔 Food Delivery Management System
+
+A command-line-based Food Delivery Management System developed using Python and SQLite. This project simplifies the food ordering and delivery process by providing restaurant browsing, menu selection, order placement, delivery tracking, and automatic delivery rider assignment.
+
+The system uses the Haversine formula to calculate geographical distances and assign the nearest available delivery rider. It also includes an order status management workflow, estimated delivery time calculation, and automated unit testing.
+
+## Technologies Used
+- Python
+- SQLite
+- SQL
+- Unittest Framework
 
 A command-line food delivery system written in Python using SQLite (no external dependencies).
+
+Food Delivery Management System built with Python and SQLite. Features include restaurant browsing, menu management, customer orders, automatic nearest-rider assignment using the Haversine formula, delivery tracking, estimated delivery time, and automated unit testing.
 
 ## Features
 - Browse restaurants and menus
